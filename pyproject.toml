@@ -1,0 +1,16 @@
+[project]
+name = "citerag"
+version = "0.1.0"
+description = "Hybrid-search RAG with cited answers and built-in evaluation"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
